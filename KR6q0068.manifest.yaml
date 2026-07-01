@@ -1,0 +1,119 @@
+canonical_identifier: bkk:krp/KR6q0068/v1
+canonical_location: https://kanripo.org/bkk/KR6q0068/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 撫州曹山元證禪師語錄
+  identifiers:
+    alt_id:
+    - T47n1987A
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T47/T47n1987A.xml
+    old_id: T47n1987A
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 原
+  label: 原
+  source_xml_id: wit1
+- short: 甲
+  label: 甲
+  source_xml_id: wit2
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0068_000.yaml, hash: 'sha256:3b67aeb44d00f4d202d5c196542d905cd3905af70f15f5d231a54225351894ac'}
+  - {seq: 1, filename: KR6q0068_001.yaml, hash: 'sha256:3a70112e79d13a74277553fd57ad9af3f462d447753900b004361d40a8c3df10'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0068_000.markers.yaml, hash: 'sha256:1b46a0ef81b2f0ed68c4b898202522a6540f5af9bc223097e8ab9443285e47e6'}
+  - {seq: 1, role: markers, filename: assets/KR6q0068_001.markers.yaml, hash: 'sha256:d4a257d30d13e53d25b063b8c68e4be2f523577106b564b023fce25e557eb93c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0068_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 曹山大師語錄序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0068_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 12226
+  label: 撫州曹山元證禪師語錄
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0068_T_001-mulu-1
+    span:
+    - body
+    - 6262
+    - 6262
+  label: 解釋洞山五位顯訣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0068_T_001-mulu-2
+    span:
+    - body
+    - 8257
+    - 8257
+  label: 逐位頌竝注別揀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0068_T_001-mulu-3
+    span:
+    - body
+    - 8877
+    - 8877
+  label: 五位旨訣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0068_T_001-mulu-4
+    span:
+    - body
+    - 9134
+    - 9134
+  label: 三種墮
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0068_T_001-mulu-5
+    span:
+    - body
+    - 10249
+    - 10249
+  label: 四種異類
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0068_T_001-mulu-6
+    span:
+    - body
+    - 12121
+    - 12121
+  label: 三然燈
+  type: mulu
+  level: 1
+hash: sha256:c47e9e171b64b15a21970633153366a2c426a71ebcf1aa61bb0a7a521340e9bf
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
