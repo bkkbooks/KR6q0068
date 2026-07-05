@@ -27,11 +27,11 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6q0068_000.yaml, hash: 'sha256:3b67aeb44d00f4d202d5c196542d905cd3905af70f15f5d231a54225351894ac'}
-  - {seq: 1, filename: KR6q0068_001.yaml, hash: 'sha256:3a70112e79d13a74277553fd57ad9af3f462d447753900b004361d40a8c3df10'}
+  - {seq: 0, filename: KR6q0068_000.yaml, hash: 'sha256:3350f6f3effc45bc3d4488ad8cc63ec92e7228c6ccb4befa7eefd23c8285fa3d'}
+  - {seq: 1, filename: KR6q0068_001.yaml, hash: 'sha256:8630d8c3d9175e9a0abf3464031ff26ec13f70c8747d142baf65bf4a1d99829e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0068_000.markers.yaml, hash: 'sha256:1b46a0ef81b2f0ed68c4b898202522a6540f5af9bc223097e8ab9443285e47e6'}
-  - {seq: 1, role: markers, filename: assets/KR6q0068_001.markers.yaml, hash: 'sha256:d4a257d30d13e53d25b063b8c68e4be2f523577106b564b023fce25e557eb93c'}
+  - {seq: 0, role: markers, filename: assets/KR6q0068_000.markers.yaml, hash: 'sha256:8cfa4a75bc708c9d2d9914f2fe5edfd8fca4e4cbe528c9242f59940a3483b50a'}
+  - {seq: 1, role: markers, filename: assets/KR6q0068_001.markers.yaml, hash: 'sha256:37dc1eb2780a81570cbd6983cc1cb85ec3d71df2e1bf1acc7d5686879b4befca'}
 table_of_contents:
 - ref:
     seq: 0
@@ -113,7 +113,4 @@ table_of_contents:
   label: 三然燈
   type: mulu
   level: 1
-hash: sha256:c47e9e171b64b15a21970633153366a2c426a71ebcf1aa61bb0a7a521340e9bf
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:4fc788c1b39984a6c0b213a3e126919d289e90c71e61d424ba7c72e0c11c1a2a
