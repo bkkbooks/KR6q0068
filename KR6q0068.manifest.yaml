@@ -27,17 +27,17 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6q0068_000.yaml, hash: 'sha256:ade6ae6a4a2d57b67ea8f0f9aef0c18eb54766c41cd7b9e5655f91fbf1b9a344'}
+  - {seq: 0, filename: KR6q0068_000.yaml, hash: 'sha256:6a690a4f024b91802fc24a15310b2fd9fa55ee2fad12bd07fc84039ce4d36699'}
   - {seq: 1, filename: KR6q0068_001.yaml, hash: 'sha256:8437bd625cc5e7c3218c637d67b1cea93df8edac5209d124c2616da4321a70ea'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0068_000.markers.yaml, hash: 'sha256:9e0220000048a9a8510301673284a80833e95a3395df3a426a149664c037ba40'}
+  - {seq: 0, role: markers, filename: assets/KR6q0068_000.markers.yaml, hash: 'sha256:05582fa0aaa589fd9df75f0c115b768cef8db5ed58da3419971b21f2d8140062'}
   - {seq: 1, role: markers, filename: assets/KR6q0068_001.markers.yaml, hash: 'sha256:828fb7927f2553c956c206010ae34ee36ddc31a1297d52f7432eb1024f2c71de'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6q0068_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 曹山大師語錄序
@@ -113,7 +113,7 @@ table_of_contents:
   label: 三然燈
   type: mulu
   level: 1
-hash: sha256:6b253ee18c88ec804a7cfd79df1f05d2f35c6e4d760bc037e33f9a74390e106e
+hash: sha256:fbf262ffe7fc73fcf426b295339cf28e238eed71c6f352301f1f460e453eb171
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
